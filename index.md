@@ -12,6 +12,10 @@ My research interests include image/video segmentation and medical image analysi
 
 ## Publications
 
+**CoField: Globally Coordinated Local Neural Fields for Medical Lesion Segmentation**<br />
+**Shijie Chang**, Yilong Hu, Zechen Liu, Weibing Sun, Huchuan Lu, Lihe Zhang<br />
+Submitted to IEEE Transactions on Image Processing (TIP) [[Code]](https://github.com/DUT-CSJ/CoField)<br />
+
 **MedSegFM: A Generative Perspective for Lesion Segmentation via Flow Matching**<br />
 **Shijie Chang**, Yilong Hu, Lihe Zhang, Zechen Liu, Huchuan Lu<br />
 International Journal of Computer Vision (IJCV) 2026 [[Paper]](https://link.springer.com/article/10.1007/s11263-026-02863-7) [[Code]](https://github.com/DUT-CSJ/MedSegFM)<br />
