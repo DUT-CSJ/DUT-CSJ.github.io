@@ -71,7 +71,7 @@ Bachelor of Electronic Information Engineering<br />
 2018 - 2022<br style="clear:both" />
 
 ## Academic Service
-* Journal Reviewer: IJCV, PR, Applied Soft Computing Journal
+* Journal Reviewer: IJCV, PR, TMM, Applied Soft Computing Journal
 * Conference Reviewer: AAAI
 
 ## Honors and Awards
