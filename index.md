@@ -19,10 +19,12 @@ Submitted to IEEE Transactions on Image Processing (TIP) [[Code]](https://github
 **DR-MaskDiff: Distance-Guided Asynchronous-Reveal Discrete Diffusion for Medical Lesion Segmentation**<br />
 Yilong Hu\*, **Shijie Chang\***, Zechen Liu, Lihe Zhang<br />
 AAAI 2027 <br />
+\*: co-first author
 
 **MedSegFM: A Generative Perspective for Lesion Segmentation via Flow Matching**<br />
 **Shijie Chang**, Yilong Hu\*, Lihe Zhang, Zechen Liu, Huchuan Lu<br />
 International Journal of Computer Vision (IJCV) 2026 [[Paper]](https://link.springer.com/article/10.1007/s11263-026-02863-7) [[Code]](https://github.com/DUT-CSJ/MedSegFM)<br />
+\*: co-first author
 
 **UniSegDiff: Boosting Unified Lesion Segmentation via a Staged Diffusion Model**<br />
 Yilong Hu, **Shijie Chang**, Lihe Zhang, Feng Tian, Weibing Sun, Huchuan Lu<br />
